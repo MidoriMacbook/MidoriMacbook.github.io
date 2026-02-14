@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карта ООПТ Липецкой области</title>
+    <!-- Подключаем CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Ваши старые стили остаются, добавляем сверху: -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- integrity пропускаем для простоты -->
+
+    <!-- ... остальной код head ... -->
+<body>
+    <!-- ... весь ваш HTML ... -->
+
+    <!-- Подключаем Leaflet перед вашим script.js -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- Ваш скрипт -->
+    <script src="script.js"></script>
+</body>
+<body>
+    <!-- Шапка сайта (Hero Section) -->
+    <section class="hero">
+        <div class="container">
+            <h1>Электронная карта ООПТ Липецкой области</h1>
+            <p class="subtitle">Профессиональная экспертиза и консультации по сохранению природного наследия и биоразнообразия региона.</p>
+            <!-- Кнопка призыва к действию -->
+            <a href="#map" class="btn btn-primary">Исследовать карту</a>
+        </div>
+    </section>
+
+    <!-- Блок с услугами / основными возможностями -->
+    <section class="services">
+        <div class="container">
+            <h2>Интерактивные возможности</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Оценка и анализ ООПТ</h3>
+                    <p>Детальные данные по каждой территории: границы, флора, фауна и охранный статус.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Маршруты и достопримечательности</h3>
+                    <p>Интерактивные тропы, описания уникальных природных объектов и мест силы.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Для эко-туристов и инвесторов</h3>
+                    <p>Информация для посещения и развития экологичного туризма в регионе.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок с целями и стандартами -->
+    <section class="standards">
+        <div class="container">
+            <h2>Наши цели в сохранении природы</h2>
+            <p>Мы помогаем региону соответствовать международным и российским природоохранным инициативам:</p>
+            <div class="standards-list">
+                <!-- Здесь будут иконки или названия стандартов -->
+                <span>Красная книга РФ</span>
+                <span>Рamsar (Водно-болотные угодья)</span>
+                <span>ЮНЕСКО</span>
+                <span>Сохранение биоразнообразия</span>
+                <span>Экологический мониторинг</span>
+                <span>Развитие экотуризма</span>
+                <span>Защита видов</span>
+                <span>Лесовосстановление</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Наша команда" -->
+    <section class="team">
+        <div class="container">
+            <h2>Наша команда: Ваши проводники в мир природы</h2>
+            <p class="team-intro">Объединяем экспертов-экологов, картографов и гидов.</p>
+            <p class="trusted">Нам доверяют ведущие научные и природоохранные организации региона</p>
+        </div>
+    </section>
+
+    <!-- Секция с картой -->
+<section id="map" class="interactive-map">
+    <div class="container">
+        <h2>Интерактивная карта ООПТ Липецкой области</h2>
+        <p class="map-description">Кликните на маркер, чтобы узнать больше о заповедном уголке.</p>
+
+        <!-- Контейнер для настоящей карты Leaflet -->
+        <div id="leaflet-map" style="height: 500px; width: 100%; border-radius: 10px; margin: 30px 0; z-index: 1;"></div>
+
+        <!-- Панель информации -->
+        <div id="site-info" class="info-panel">
+            <h3>Информация о достопримечательности</h3>
+            <p>Кликните на маркер на карте, чтобы увидеть подробности.</p>
+        </div>
+    </div>
+</section>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Электронная карта ООПТ Липецкой области. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Подключаем JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
